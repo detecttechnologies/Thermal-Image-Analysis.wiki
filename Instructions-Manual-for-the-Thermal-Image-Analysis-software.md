@@ -1,5 +1,4 @@
 ## General instructions and notes:
-***
 * The software runs as a Command Line Interface. The options are displayed on the command line, and the user input is entered either in the terminal itself or on the image (whenever an image is present)
 * All the image interactions are with OpenCV which makes use of the QT backend. When an image is present, and options are displayed on the command line, change the main window to the image window and press the option number key on the keyboard followed by the `Enter` key. 
 _Note: In some cases, you might have to Alt+Tab to the image window. (Will fix this later if I can)_
